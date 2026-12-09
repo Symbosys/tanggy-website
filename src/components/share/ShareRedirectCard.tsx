@@ -36,7 +36,7 @@ export function ShareRedirectCard({
       <div className="w-full max-w-md rounded-2xl border border-[#EAEAEA] bg-white p-6 shadow-sm">
         <div className="mb-5 flex items-center gap-3">
           <Image
-            src="/logo.png"
+            src="/tanggy-logo.png"
             alt="Tanggy"
             width={44}
             height={44}

@@ -40,7 +40,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    openGraph: { title, description, images: ["/logo.png"] },
+    openGraph: { title, description, images: ["/tanggy-logo.png"] },
   };
 }
 

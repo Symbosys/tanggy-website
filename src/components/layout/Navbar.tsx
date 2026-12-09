@@ -109,7 +109,7 @@ export function Navbar() {
           duration: 0.28,
           ease: "power3.out",
           clearProps: "opacity,transform",
-        }
+        },
       );
       gsap.fromTo(
         ".drawer-item",
@@ -121,7 +121,7 @@ export function Navbar() {
           stagger: 0.035,
           ease: "power2.out",
           clearProps: "opacity,transform",
-        }
+        },
       );
     }, drawerRef);
 
@@ -144,27 +144,18 @@ export function Navbar() {
           {/* Left: Horizontal Tanggy Brand Lockup + Subtle Divider */}
           <div className="flex shrink-0 items-center">
             <Link
-              href="#top"
-              className="group flex items-center gap-1 transition-transform duration-300 hover:scale-[1.02] sm:gap-1.5"
+              href="/"
+              className="group flex items-center transition-transform duration-300 hover:scale-[1.02]"
             >
-              <div className="relative h-8 w-8 shrink-0 overflow-hidden sm:h-9 sm:w-9">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-full border border-orange-200/80 bg-white p-0.5 shadow-xs sm:h-16 sm:w-16">
                 <Image
-                  src="/logo.png"
+                  src="/tanggy-logo.png"
                   alt="Tanggy logo"
-                  width={64}
-                  height={64}
-                  className="absolute left-1/2 -top-[2px] h-14 w-14 max-w-none -translate-x-1/2 object-contain mix-blend-multiply sm:-top-[3px] sm:h-16 sm:w-16"
+                  width={96}
+                  height={96}
+                  className="h-full w-full rounded-full object-contain"
                   priority
                 />
-              </div>
-              <div className="flex flex-col">
-                <span className="text-[19px] font-bold leading-none tracking-tight text-[#111827] sm:text-[22px]">
-                  <span className="text-[#ea580c]">t</span>anggy
-                  <span className="text-[#ea580c]">.</span>
-                </span>
-                <span className="mt-0.5 whitespace-nowrap font-script text-[11px] leading-none text-[#374151] sm:text-[13px]">
-                  Taste Beyond Ordinary
-                </span>
               </div>
             </Link>
 
@@ -196,7 +187,7 @@ export function Navbar() {
           {/* Right: Search Icon & Order Now CTA (Desktop) */}
           <div className="hidden shrink-0 items-center gap-2 lg:flex xl:gap-3">
             <a
-              href="#food"
+              href="/#food"
               aria-label="Explore food"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-[#fff1e6] text-[#9a3412] transition-colors duration-200 hover:bg-[#ffe2cc] hover:text-[#ea580c] xl:h-10 xl:w-10"
             >
@@ -217,7 +208,7 @@ export function Navbar() {
 
             <a
               ref={orderBtnRef}
-              href="#app"
+              href="/#app"
               className="animate-shimmer inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-linear-to-r from-[#f97316] to-[#dc4c07] px-4 py-2 text-[13px] font-bold text-white shadow-lg shadow-orange-500/30 transition-shadow duration-200 hover:shadow-xl hover:shadow-orange-500/45 xl:gap-2 xl:px-5 xl:py-2.5 xl:text-sm"
             >
               <svg
@@ -233,14 +224,14 @@ export function Navbar() {
                   d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z"
                 />
               </svg>
-              <span>Order Now</span>
+              <span>Order From Tanggy App</span>
             </a>
           </div>
 
           {/* Tablet & Mobile Right Controls */}
           <div className="flex shrink-0 items-center gap-2 lg:hidden">
             <a
-              href="#food"
+              href="/#food"
               aria-label="Explore food"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-[#fff1e6] text-[#9a3412] transition-colors hover:bg-[#ffe2cc]"
             >
@@ -260,7 +251,7 @@ export function Navbar() {
             </a>
 
             <a
-              href="#app"
+              href="/#app"
               className="animate-shimmer hidden items-center gap-1.5 whitespace-nowrap rounded-full bg-linear-to-r from-[#f97316] to-[#dc4c07] px-4 py-2 text-xs font-bold text-white shadow-md shadow-orange-500/25 sm:inline-flex"
             >
               <svg
@@ -276,7 +267,7 @@ export function Navbar() {
                   d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z"
                 />
               </svg>
-              <span>Order Now</span>
+              <span>Order From Tanggy App</span>
             </a>
 
             <button
@@ -360,7 +351,7 @@ export function Navbar() {
 
               <div className="drawer-item mt-3 border-t border-gray-100 pt-4">
                 <a
-                  href="#app"
+                  href="/#app"
                   className="animate-shimmer flex w-full items-center justify-center gap-2 rounded-full bg-linear-to-r from-[#f97316] to-[#dc4c07] py-3 text-sm font-bold text-white shadow-md shadow-orange-500/25 transition-transform active:scale-[0.98]"
                   onClick={() => setMenuOpen(false)}
                 >
@@ -377,7 +368,7 @@ export function Navbar() {
                       d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z"
                     />
                   </svg>
-                  <span>Order Now</span>
+                  <span>Order From Tanggy App</span>
                 </a>
               </div>
             </div>

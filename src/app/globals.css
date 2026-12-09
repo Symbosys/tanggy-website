@@ -35,7 +35,7 @@
 html {
   scroll-behavior: smooth;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -43,7 +43,7 @@ body {
   color: var(--brand-text);
   font-family: var(--font-jakarta), system-ui, sans-serif;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 @keyframes float {
