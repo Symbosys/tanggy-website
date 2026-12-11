@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   description:
     "Tanggy brings three food modes in one app — Biryani, Cooked meals, and South Indian classics. Order in seconds with live tracking.",
   icons: {
-    icon: "/tanggy-logo.png",
-    apple: "/tanggy-logo.png",
+    icon: "/favicon.png",
+    apple: "/favicon.png",
   },
 };
 
