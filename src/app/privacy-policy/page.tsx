@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPolicyPage() {
+  
   return (
     <>
       <Navbar />
